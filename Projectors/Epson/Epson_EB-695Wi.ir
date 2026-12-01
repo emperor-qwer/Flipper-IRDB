@@ -6,6 +6,9 @@ type: parsed
 protocol: NECext
 address: 83 55 00 00
 command: 90 6F 00 00
+protocol: NECext
+address: 83 55 00 00
+command: 90 6F 00 00
 # 
 name: SourceSRC
 type: parsed
